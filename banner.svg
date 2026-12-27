@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Everything in Rust — Fast, minimal, native open-source software">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f17"/>
+      <stop offset="55%" stop-color="#111723"/>
+      <stop offset="100%" stop-color="#0e1420"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+    <linearGradient id="prismFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0.16"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" opacity="0.55"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect width="1200" height="320" rx="16"/>
+    </clipPath>
+    <style>
+      .title { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-weight: 700; font-size: 54px; fill: #e8eef7; letter-spacing: -1.5px; }
+      .sub { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-weight: 400; font-size: 20px; fill: #94a3b8; }
+      .mono { font-family: ui-monospace, 'Cascadia Code', Consolas, monospace; font-size: 13px; fill: #7dd3fc; letter-spacing: 1px; }
+      /* GPU-composited properties only: transform + opacity */
+      .scan {
+        will-change: transform, opacity;
+        animation: scanMove 5.5s linear infinite;
+      }
+      .pulse {
+        will-change: opacity;
+        animation: pulseFade 3.8s ease-in-out infinite;
+      }
+      .float {
+        will-change: transform;
+        animation: floatY 5s ease-in-out infinite;
+      }
+      .orbit {
+        transform-origin: 0px 0px;
+        will-change: transform;
+        animation: spinSlow 24s linear infinite;
+      }
+      @keyframes scanMove {
+        0% { transform: translate3d(-240px, 0, 0); opacity: 0; }
+        15% { opacity: 0.9; }
+        85% { opacity: 0.9; }
+        100% { transform: translate3d(1220px, 0, 0); opacity: 0; }
+      }
+      @keyframes pulseFade {
+        0%, 100% { opacity: 0.6; }
+        50% { opacity: 1; }
+      }
+      @keyframes floatY {
+        0%, 100% { transform: translate3d(960px, 160px, 0); }
+        50% { transform: translate3d(960px, 152px, 0); }
+      }
+      @keyframes spinSlow {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .scan, .pulse, .float, .orbit { animation: none; }
+        .float { transform: translate3d(960px, 160px, 0); }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Background & architectural grid -->
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+
+    <!-- GPU-composited top sweep beam -->
+    <rect class="scan" y="0" width="240" height="3" fill="url(#accent)"/>
+    <rect x="0" y="317" width="1200" height="3" fill="url(#accent)" opacity="0.45"/>
+
+    <!-- Floating geometric emblem (right side) -->
+    <g class="float" transform="translate(960, 160)">
+      <g class="orbit">
+        <polygon points="0,-82 71,-41 71,41 0,82 -71,41 -71,-41" fill="url(#prismFill)" stroke="#22d3ee" stroke-width="2.2" class="pulse"/>
+        <polygon points="0,-54 47,-27 47,27 0,54 -47,27 -47,-27" fill="none" stroke="#f97316" stroke-width="1.8" opacity="0.9"/>
+      </g>
+      <line x1="0" y1="-82" x2="0" y2="82" stroke="#7dd3fc" stroke-width="1.2" opacity="0.55"/>
+      <line x1="-71" y1="-41" x2="71" y2="41" stroke="#7dd3fc" stroke-width="1.2" opacity="0.35"/>
+      <line x1="71" y1="-41" x2="-71" y2="41" stroke="#f97316" stroke-width="1.2" opacity="0.35"/>
+      <circle cx="0" cy="0" r="8" fill="#22d3ee" class="pulse"/>
+    </g>
+
+    <!-- Typography (left side) -->
+    <g transform="translate(76, 118)">
+      <text class="mono" x="0" y="0">OPEN-SOURCE COLLECTIVE · @EVERYTHING-IN-RUST</text>
+      <text class="title" x="0" y="64">Everything in Rust</text>
+      <text class="sub" x="0" y="106">Fast, tiny, native tools built to replace bloated desktop apps.</text>
+    </g>
+  </g>
+</svg>
