@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/open-sorcerer-lab/.github/main/banner-v2.svg" alt="Open Sorcerer Lab" width="100%" style="max-width: 1200px; height: auto;" />
+  <img src="https://raw.githubusercontent.com/open-sorcerer-lab/.github/main/banner-v3.svg" alt="Open Sorcerer Lab" width="100%" style="max-width: 1200px; height: auto;" />
 </p>
 
 <p align="center">
