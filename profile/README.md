@@ -7,10 +7,10 @@
     <img src="https://img.shields.io/badge/Open%20Source-100%25%20Free-22d3ee?style=flat-square" alt="100% Free & Open Source" />
   </a>
   <a href="https://github.com/open-sorcerer-lab">
-    <img src="https://img.shields.io/badge/Privacy-Zero%20Telemetry-818cf8?style=flat-square" alt="Zero Telemetry" />
+    <img src="https://img.shields.io/badge/Privacy-Zero%20Tracking-818cf8?style=flat-square" alt="Zero Tracking" />
   </a>
   <a href="https://github.com/open-sorcerer-lab">
-    <img src="https://img.shields.io/badge/Platforms-Windows%20%7C%20macOS%20%7C%20Linux-0f172a?style=flat-square" alt="Cross-platform" />
+    <img src="https://img.shields.io/badge/Built%20For-Everyone-a855f7?style=flat-square" alt="Built for Everyone" />
   </a>
   <a href="https://github.com/open-sorcerer-lab/prism-downloader/blob/main/LICENSE">
     <img src="https://img.shields.io/badge/License-MIT-f97316?style=flat-square" alt="MIT License" />
@@ -19,25 +19,24 @@
 
 ---
 
-### What we build
+### What we do
 
-**Open Sorcerer Lab** builds fast, clean, open-source apps and utilities that replace paid, ad-filled, or bloated software—using whatever language or stack gets the job done best.
+**Open Sorcerer Lab** is an open lab where we turn ideas into free, open-source projects—tools, apps, experiments, libraries, automation, and whatever comes next.
 
-- **Free & open forever** — transparent source code, MIT licensed, no paywalls or dark patterns.
-- **Respects your machine** — lightweight native performance, low RAM, zero bloat.
-- **Respects your privacy** — no tracking, no telemetry, no accounts required.
-- **Built for everyone** — simple one-time setup, autopilot UX, cross-platform builds.
+- **Open by default** — transparent code, MIT licensed, no paywalls or locked ecosystems.
+- **No single niche** — any language, any platform, any problem worth solving cleanly.
+- **Respects users** — fast, simple, and free of tracking or unnecessary clutter.
 
 ---
 
 ### Projects
 
-| Project | What it does | Platforms | Status |
-| --- | --- | --- | --- |
-| [**Prism Downloader**](https://github.com/open-sorcerer-lab/prism-downloader) | Fast, open-source IDM alternative with multi-connection chunked downloads, parallel ZIP extraction, system tray autopilot, and a browser extension. | Windows · macOS · Linux | Active (v0.1) |
+| Project | What it does | Status |
+| --- | --- | --- |
+| [**Prism Downloader**](https://github.com/open-sorcerer-lab/prism-downloader) | Fast, lightweight download manager with multi-connection chunks, parallel ZIP extraction, system tray autopilot, and a browser extension (Windows · macOS · Linux). | Active (v0.1) |
 
 ---
 
-### Get involved
+### Join the lab
 
-Have an idea for an annoying paid or bloated app we should replace with a clean open-source version? Open an issue, share feedback, or send a PR—everyone is welcome here.
+Got an idea, bug report, or PR? Jump into any repo and build with us—new experiments are always brewing.
